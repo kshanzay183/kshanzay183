@@ -5,7 +5,7 @@ I'm a cybersecurity student at **Seneca Polytechnic** (Honours Bachelor of Infor
 
 Most of my learning happens in the lab: building multi-VM networks, joining Linux machines to Active Directory, automating configuration with Ansible, and digging through Sysmon logs in Splunk to figure out what an attacker was doing. This profile is where I document that work.
 
-📍 Pickering, Ontario &nbsp;·&nbsp; 🔎 Looking for a **Summer 2027** internship in IT security, SOC, or infrastructure
+
 
 ---
 
